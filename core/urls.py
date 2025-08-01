@@ -6,3 +6,4 @@ urlpatterns = [
     path('about/', about, name='about'),
     path('login/', login, name='login'),
 ]
+#ب
