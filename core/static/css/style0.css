@@ -1,0 +1,26 @@
+body {
+  background-color: #121212;
+  color: #f1f1f1;
+  font-family: Arial, sans-serif;
+}
+.card-title,
+.card-text{
+color:black;
+}
+
+.my-buttom{
+  background-color: rgb(8, 112, 239);
+  color: aliceblue;
+  padding: 5px 10px;
+  border: none ;
+  border-radius: 5px ;
+  text-decoration: none ;
+  cursor: pointer ;
+  font-size: 15px ;
+  display: inline-block;
+  transition: 0.3s ;
+}
+
+.my-buttom:hover{
+  background-color: rgb(8, 112, 239);
+}
